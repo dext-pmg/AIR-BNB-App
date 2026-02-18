@@ -1,0 +1,12 @@
+{
+  "units": [
+    {
+      "id": "1",
+      "type": "Executive Bedsitter",
+      "price": 2500,
+      "location": "Nairobi",
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    }
+  ],
+  "bookings": []
+}
